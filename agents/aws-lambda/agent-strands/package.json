@@ -12,25 +12,25 @@
   },
   "dependencies": {
     "@aws-lambda-powertools/logger": "^2.36.0",
-    "@aws-sdk/credential-provider-node": "^3.972.97",
+    "@aws-sdk/credential-provider-node": "^3.972.98",
     "@llm-ts-example/common-backend-core": "workspace:*",
-    "@strands-agents/sdk": "^1.25.0",
-    "aws-cdk-lib": "^2.277.0",
+    "@strands-agents/sdk": "^1.26.0",
+    "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
     "uuid": "^14.0.3"
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.164",
     "@types/node": "26.6.6",
-    "aws-cdk": "^2.1148.1",
+    "aws-cdk": "^2.1149.0",
     "dotenv": "^18.0.10",
     "esbuild": "^0.28.2",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
+    "oxfmt": "^0.79.0",
+    "oxlint": "^1.94.0",
     "oxlint-plugin-awscdk": "^1.0.4",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   }
 }

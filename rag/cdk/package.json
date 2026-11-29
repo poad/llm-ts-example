@@ -12,14 +12,14 @@
     "lint-fix": "oxlint . --fix && oxfmt --write ."
   },
   "dependencies": {
-    "@arizeai/openinference-instrumentation-bedrock": "^0.5.8",
-    "@arizeai/openinference-instrumentation-langchain": "^4.2.1",
+    "@arizeai/openinference-instrumentation-bedrock": "^0.5.12",
+    "@arizeai/openinference-instrumentation-langchain": "^4.2.4",
     "@aws-lambda-powertools/logger": "^2.36.0",
-    "@aws-sdk/credential-provider-node": "^3.972.97",
-    "@langchain/aws": "^1.5.2",
-    "@langchain/core": "^1.4.1",
-    "@langchain/langgraph": "^1.7.4",
-    "@langchain/openai": "^1.8.4",
+    "@aws-sdk/credential-provider-node": "^3.972.98",
+    "@langchain/aws": "^1.5.3",
+    "@langchain/core": "^1.5.0",
+    "@langchain/langgraph": "^1.7.5",
+    "@langchain/openai": "^1.8.5",
     "@langchain/pinecone": "^1.0.3",
     "@llm-ts-example/common-backend-core": "workspace:*",
     "@llm-ts-example/common-backend-langchain": "workspace:*",
@@ -34,9 +34,9 @@
     "@opentelemetry/semantic-conventions": "^1.45.0",
     "@pinecone-database/pinecone": "^9.2.0",
     "@smithy/eventstream-codec": "^4.5.2",
-    "aws-cdk-lib": "^2.277.0",
+    "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
-    "langchain": "^1.6.6",
+    "langchain": "^1.6.7",
     "langfuse": "^3.39.2",
     "langfuse-langchain": "^3.39.2",
     "source-map-support": "^0.5.21",
@@ -46,15 +46,15 @@
   "devDependencies": {
     "@types/aws-lambda": "^8.10.164",
     "@types/node": "^26.6.6",
-    "aws-cdk": "^2.1148.1",
+    "aws-cdk": "^2.1149.0",
     "dotenv": "^18.0.10",
     "esbuild": "^0.28.2",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
+    "oxfmt": "^0.79.0",
+    "oxlint": "^1.94.0",
     "oxlint-plugin-awscdk": "^1.0.4",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   }
 }
