@@ -16,7 +16,7 @@
   "dependencies": {
     "@langchain/aws": "^1.5.3",
     "@langchain/classic": "^1.0.62",
-    "@langchain/core": "^1.5.0",
+    "@langchain/core": "^1.5.1",
     "@langchain/langgraph": "^1.7.5",
     "@langchain/openai": "^1.8.5",
     "@langchain/pinecone": "^1.0.3",
@@ -27,13 +27,13 @@
     "dotenv": "^18.0.10",
     "html-to-text": "^10.0.1",
     "jsdom": "^31.0.1",
-    "langchain": "^1.6.7"
+    "langchain": "^1.6.8"
   },
   "devDependencies": {
     "@types/html-to-text": "^9.0.4",
     "@types/node": "^26.6.6",
-    "oxfmt": "^0.79.0",
-    "oxlint": "^1.94.0",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "typescript": "^7.0.2"
   }
 }

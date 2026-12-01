@@ -74,6 +74,7 @@ minimumReleaseAgeExclude:
   - '@solidjs/vite-plugin@3.0.1'
   - '@xyflow/react@13.0.0'
   - '@xyflow/system@1.0.0'
+  - cross-spawn@7.1.0
 
 overrides:
   semver: '>=7'
@@ -90,6 +91,7 @@ overrides:
   protobufjs@<=7.6.2: ^7.6.3
   sharp@<0.35.5: ^0.35.5
   protobufjs@>=8.0.0 <=8.6.5: ^8.6.6
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
 
 permissions:
   solid-js:
