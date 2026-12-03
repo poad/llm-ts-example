@@ -17,7 +17,7 @@
     "@arizeai/openinference-instrumentation-bedrock": "^0.5.12",
     "@arizeai/openinference-instrumentation-langchain": "^4.2.4",
     "@aws-lambda-powertools/logger": "^2.37.0",
-    "@aws-sdk/credential-provider-node": "^3.972.98",
+    "@aws-sdk/credential-provider-node": "^3.972.99",
     "@dotenvx/dotenvx": "^2.38.2",
     "@grpc/grpc-js": "^1.14.7",
     "@langchain/aws": "^1.5.3",
@@ -53,12 +53,12 @@
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }

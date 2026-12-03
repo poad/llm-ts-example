@@ -44,7 +44,7 @@ blockExoticSubdeps: true
 
 minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
-  - pnpm@12.25.1
+  - pnpm@12.26.0
 
   - '@solidjs/babel-plugin@2.0.0'
   - '@solidjs/compiler-darwin-arm64@2.0.0'
@@ -63,6 +63,7 @@ minimumReleaseAgeExclude:
   - '@xyflow/react@13.0.0'
   - '@xyflow/system@1.0.0'
   - cross-spawn@7.1.0
+  - node@26.14.0
 
 overrides:
   semver: '>=7'

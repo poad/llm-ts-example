@@ -12,7 +12,7 @@
     "lint-fix": "oxlint . --fix && oxfmt --write ."
   },
   "dependencies": {
-    "@aws-sdk/credential-provider-node": "^3.972.98",
+    "@aws-sdk/credential-provider-node": "^3.972.99",
     "@langchain/anthropic": "^1.6.6",
     "@langchain/aws": "^1.5.3",
     "@langchain/core": "^1.5.1",
@@ -26,18 +26,18 @@
     "@opentelemetry/sdk-trace": "^3.1.1",
     "@opentelemetry/semantic-conventions": "^1.45.0",
     "@traceloop/node-server-sdk": "^0.27.0",
-    "deepagents": "^1.17.0",
+    "deepagents": "^1.17.1",
     "dotenv": "^18.0.10",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "langchain": "^1.6.8",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.95.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }

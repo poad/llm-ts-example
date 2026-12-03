@@ -17,7 +17,7 @@
     "@arizeai/openinference-instrumentation-langchain": "^4.2.4",
     "@arizeai/phoenix-otel": "^3.1.1",
     "@aws-lambda-powertools/logger": "^2.37.0",
-    "@aws-sdk/credential-provider-node": "^3.972.98",
+    "@aws-sdk/credential-provider-node": "^3.972.99",
     "@langchain/aws": "^1.5.3",
     "@langchain/classic": "^1.0.62",
     "@langchain/core": "^1.5.1",
@@ -52,7 +52,7 @@
   },
   "devDependencies": {
     "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@typescript/native": "npm:typescript@^7.0.2",
     "aws-cdk": "^2.1149.0",
     "dotenv": "^18.0.10",
@@ -62,7 +62,7 @@
     "oxlint-plugin-awscdk": "^1.0.4",
     "tsx": "^4.23.15",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   }
 }
