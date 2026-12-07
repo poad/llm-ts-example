@@ -12,8 +12,8 @@
     "test": "poku --parallel ."
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.4",
-    "solid-js": "^2.0.4",
+    "@solidjs/web": "^2.0.5",
+    "solid-js": "^2.0.5",
     "uuid": "^14.0.3"
   },
   "devDependencies": {

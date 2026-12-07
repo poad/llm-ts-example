@@ -11,8 +11,8 @@
     "lint-fix": "oxlint . --fix && oxfmt --write ."
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.4",
-    "solid-js": "^2.0.4",
+    "@solidjs/web": "^2.0.5",
+    "solid-js": "^2.0.5",
     "solid-markdown": "^2.1.1",
     "uuid": "^14.0.3"
   },

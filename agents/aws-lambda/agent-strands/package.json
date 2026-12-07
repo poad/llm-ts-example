@@ -14,7 +14,7 @@
     "@aws-lambda-powertools/logger": "^2.37.0",
     "@aws-sdk/credential-provider-node": "^3.972.99",
     "@llm-ts-example/common-backend-core": "workspace:*",
-    "@strands-agents/sdk": "^1.26.0",
+    "@strands-agents/sdk": "^1.27.0",
     "aws-cdk-lib": "^2.278.0",
     "constructs": "^10.8.1",
     "uuid": "^14.0.3"
