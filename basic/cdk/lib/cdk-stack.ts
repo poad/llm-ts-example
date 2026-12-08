@@ -133,7 +133,7 @@ export class CloudfrontCdnTemplateStack extends cdk.Stack {
         ...phoenixCloudEnv,
       },
       bundling: {
-        target: 'node22',
+        target: 'node26',
         minify: true,
         format: nodejs.OutputFormat.ESM,
         banner:
@@ -208,7 +208,7 @@ export class CloudfrontCdnTemplateStack extends cdk.Stack {
       },
       additionalBehaviors: {
         [`${apiRootPath}*`]: {
-          origin: new origins.FunctionUrlOrigin(
+          origin: origins.FunctionUrlOrigin.withOriginAccessControl(
             fn.addFunctionUrl({
               authType: cdk.aws_lambda.FunctionUrlAuthType.AWS_IAM,
               invokeMode: cdk.aws_lambda.InvokeMode.RESPONSE_STREAM,
@@ -265,28 +265,6 @@ export class CloudfrontCdnTemplateStack extends cdk.Stack {
       retainOnDelete: false,
       role: deployRole,
     });
-
-    // OAC for Lambda
-    const cfnOriginAccessControl = new cdk.aws_cloudfront.CfnOriginAccessControl(
-      this,
-      'OriginAccessControl',
-      {
-        originAccessControlConfig: {
-          name: `OAC for Lambda Functions URL (${functionName})`,
-          originAccessControlOriginType: 'lambda',
-          signingBehavior: 'always',
-          signingProtocol: 'sigv4',
-        },
-      },
-    );
-
-    const cfnDistribution = cf.node.defaultChild as cdk.aws_cloudfront.CfnDistribution;
-
-    // Set OAC for Lambda
-    cfnDistribution.addPropertyOverride(
-      'DistributionConfig.Origins.1.OriginAccessControlId',
-      cfnOriginAccessControl.attrId,
-    );
 
     // Add permission Lambda Function URLs
     fn.addPermission('AllowCloudFrontServicePrincipalFunctionUrl', {

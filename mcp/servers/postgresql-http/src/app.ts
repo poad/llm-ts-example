@@ -4,17 +4,13 @@ import { Logger } from '@aws-lambda-powertools/logger';
 import { StreamableHTTPTransport } from '@hono/mcp';
 import { McpServer } from '@modelcontextprotocol/server';
 import { Context, Hono } from 'hono';
-import { BlankEnv, BlankInput } from 'hono/types';
+import { BlankInput, Env } from 'hono/types';
 
 const logger = new Logger();
 
-export const app = new Hono();
+export const app = new Hono<Env, {}, '/'>();
 
-const handleError = (
-  c: Context<BlankEnv, '/mcp', BlankInput>,
-  reason: unknown,
-  logMessage: string,
-) => {
+const handleError = (c: Context<Env, '/mcp', BlankInput>, reason: unknown, logMessage: string) => {
   const errorDetails =
     reason instanceof Error
       ? { message: reason.message, stack: reason.stack, name: reason.name }
