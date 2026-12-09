@@ -27,6 +27,6 @@
     "oxlint": "^1.96.0",
     "solid-refresh": "^0.7.8",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0"
+    "vite": "^8.4.1"
   }
 }

@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@aws-sdk/credential-provider-node": "^3.972.100",
-    "@langchain/anthropic": "^1.6.6",
+    "@langchain/anthropic": "^1.6.7",
     "@langchain/aws": "^1.5.3",
     "@langchain/core": "^1.5.1",
     "@langchain/mcp-adapters": "^2.0.3",
@@ -32,12 +32,12 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "langchain": "^1.6.8",
+    "langchain": "^1.6.9",
     "oxfmt": "^0.81.0",
     "oxlint": "^1.96.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   }
 }

@@ -15,10 +15,10 @@
   },
   "dependencies": {
     "@langchain/aws": "^1.5.3",
-    "@langchain/classic": "^1.0.62",
+    "@langchain/classic": "^1.0.63",
     "@langchain/core": "^1.5.1",
-    "@langchain/langgraph": "^1.7.5",
-    "@langchain/openai": "^1.8.5",
+    "@langchain/langgraph": "^1.7.6",
+    "@langchain/openai": "^1.8.6",
     "@langchain/pinecone": "^1.0.3",
     "@langchain/textsplitters": "^1.0.2",
     "@pinecone-database/pinecone": "^9.2.0",
@@ -27,7 +27,7 @@
     "dotenv": "^18.0.10",
     "html-to-text": "^10.0.1",
     "jsdom": "^31.0.1",
-    "langchain": "^1.6.8"
+    "langchain": "^1.6.9"
   },
   "devDependencies": {
     "@types/html-to-text": "^9.0.4",

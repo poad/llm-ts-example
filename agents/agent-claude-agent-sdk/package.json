@@ -14,7 +14,7 @@
     "lint-fix": "oxlint . --fix && oxfmt --write ."
   },
   "dependencies": {
-    "@anthropic-ai/claude-agent-sdk": "^0.3.333",
+    "@anthropic-ai/claude-agent-sdk": "^0.3.334",
     "uuid": "^14.0.3",
     "zod": "^4.6.7"
   },
@@ -26,7 +26,7 @@
     "oxlint": "^1.96.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2"
   }
 }
