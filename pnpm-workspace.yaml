@@ -44,7 +44,7 @@ blockExoticSubdeps: true
 
 minimumReleaseAge: 10080 # 7 days in minutes
 minimumReleaseAgeExclude:
-  - pnpm@12.28.0
+  - pnpm@12.29.0
   - node@26.15.0
 
   - '@solidjs/signals@2.0.5'
@@ -71,6 +71,7 @@ overrides:
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
   minimatch@>=11.0.6 <=11.0.9: ^11.0.10
   '@stablelib/ed25519@<=2.0.2': ^2.1.0
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
 
 permissions:
   solid-js:
