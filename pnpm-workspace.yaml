@@ -52,6 +52,17 @@ minimumReleaseAgeExclude:
   - solid-js@2.0.5
   - minimatch@11.0.10
   - hono@5.0.0
+  - '@anthropic-ai/claude-agent-sdk-win32-arm64@0.3.340'
+  - '@next/env@16.5.2'
+  - '@next/swc-darwin-arm64@16.5.2'
+  - '@next/swc-darwin-x64@16.5.2'
+  - '@next/swc-linux-arm64-gnu@16.5.2'
+  - '@next/swc-linux-arm64-musl@16.5.2'
+  - '@next/swc-linux-x64-gnu@16.5.2'
+  - '@next/swc-linux-x64-musl@16.5.2'
+  - '@next/swc-win32-arm64-msvc@16.5.2'
+  - '@next/swc-win32-x64-msvc@16.5.2'
+  - next@16.5.2
 
 overrides:
   semver: '>=7'

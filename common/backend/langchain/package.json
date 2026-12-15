@@ -26,15 +26,15 @@
   },
   "dependencies": {
     "@langchain/aws": "^1.5.3",
-    "@langchain/core": "^1.5.1",
-    "@langchain/openai": "^1.8.6",
+    "@langchain/core": "^1.5.3",
+    "@langchain/openai": "^1.8.7",
     "@llm-ts-example/common-backend-core": "workspace:*",
     "@llm-ts-example/common-core": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "typescript": "^7.0.2"
   }
 }

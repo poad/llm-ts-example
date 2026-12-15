@@ -23,10 +23,10 @@
     "@types/node": "^26.6.11",
     "eslint-plugin-solid": "^0.20.1",
     "jsdom": "^31.0.1",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "solid-refresh": "^0.7.8",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1"
+    "vite": "^8.4.2"
   }
 }
