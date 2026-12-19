@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@aws-lambda-powertools/logger": "^2.37.0",
-    "@aws-sdk/credential-providers": "^3.1187.0",
+    "@aws-sdk/credential-providers": "^3.1189.0",
     "@modelcontextprotocol/client": "^2.5.0",
     "@opentelemetry/api": "^1.10.0",
     "@opentelemetry/exporter-logs-otlp-proto": "^0.302.0",
@@ -32,11 +32,11 @@
     "@opentelemetry/sdk-trace-node": "^2.12.1",
     "@strands-agents/sdk": "^1.28.0",
     "uuid": "^14.0.3",
-    "ws": "^8.23.1",
+    "ws": "^8.23.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "rimraf": "^6.1.4",

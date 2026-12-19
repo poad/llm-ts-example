@@ -22,7 +22,7 @@
     "@solidjs/testing-library": "1.0.0-rc.2",
     "@solidjs/vite-plugin": "^3.0.1",
     "@types/crypto-js": "^4.2.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "crypto-js": "^4.2.0",
     "eslint-plugin-solid": "^0.20.1",
     "oxfmt": "^0.82.0",
