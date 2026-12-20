@@ -12,12 +12,12 @@
     "lint-fix": "oxlint . --fix && oxfmt --write ."
   },
   "dependencies": {
-    "@ai-sdk/amazon-bedrock": "^5.0.160",
-    "@ai-sdk/azure": "^4.0.141",
+    "@ai-sdk/amazon-bedrock": "^5.0.161",
+    "@ai-sdk/azure": "^4.0.142",
     "@llm-ts-example/common-backend-core": "workspace:*",
     "@llm-ts-example/common-core": "workspace:*",
     "@smithy/eventstream-codec": "^4.5.2",
-    "ai": "^7.1.4",
+    "ai": "^7.1.5",
     "aws-cdk-lib": "^2.279.0",
     "constructs": "^10.8.1",
     "dotenv": "^18.0.10",
@@ -31,7 +31,7 @@
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
     "oxlint-plugin-awscdk": "^1.0.6",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vite": "^8.4.4",
     "vitest": "^5.1.2"
