@@ -12,10 +12,10 @@
     "lint-fix": "oxlint . --fix && oxfmt --write ."
   },
   "dependencies": {
-    "@aws-sdk/credential-provider-node": "^3.972.102",
+    "@aws-sdk/credential-provider-node": "^3.973.0",
     "@langchain/anthropic": "^1.6.9",
-    "@langchain/aws": "^1.5.4",
-    "@langchain/core": "^1.5.4",
+    "@langchain/aws": "^1.5.5",
+    "@langchain/core": "^1.5.5",
     "@langchain/mcp-adapters": "^2.0.3",
     "@opentelemetry/api": "^1.10.0",
     "@opentelemetry/exporter-trace-otlp-http": "^0.302.0",
@@ -32,9 +32,9 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "langchain": "^1.6.11",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "langchain": "^1.6.12",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vite": "^8.4.4",

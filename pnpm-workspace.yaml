@@ -104,6 +104,8 @@ overrides:
   minimatch@>=11.0.6 <=11.0.9: ^11.0.10
   '@stablelib/ed25519@<=2.0.2': ^2.1.0
   css-what@>=2.0.0 <8.1.0: ^8.1.0
+  domutils@>=1.0.0 <=4.0.2: ^4.1.0
+  parse5@>=7.0.0 <8.1.1: ^8.1.1
 
 permissions:
   solid-js:

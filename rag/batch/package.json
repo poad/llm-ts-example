@@ -14,10 +14,10 @@
     "start": "node dist/index.js"
   },
   "dependencies": {
-    "@langchain/aws": "^1.5.4",
+    "@langchain/aws": "^1.5.5",
     "@langchain/classic": "^1.0.66",
-    "@langchain/core": "^1.5.4",
-    "@langchain/langgraph": "^1.8.0",
+    "@langchain/core": "^1.5.5",
+    "@langchain/langgraph": "^1.8.1",
     "@langchain/openai": "^1.8.8",
     "@langchain/pinecone": "^1.0.3",
     "@langchain/textsplitters": "^1.0.2",
@@ -27,13 +27,13 @@
     "dotenv": "^18.0.10",
     "html-to-text": "^10.0.1",
     "jsdom": "^31.3.0",
-    "langchain": "^1.6.11"
+    "langchain": "^1.6.12"
   },
   "devDependencies": {
     "@types/html-to-text": "^9.0.4",
     "@types/node": "^26.6.12",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "^7.0.2"
   }
 }

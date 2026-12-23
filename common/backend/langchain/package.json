@@ -25,16 +25,16 @@
     "lint-fix": "oxlint . --fix && oxfmt --write ."
   },
   "dependencies": {
-    "@langchain/aws": "^1.5.4",
-    "@langchain/core": "^1.5.4",
+    "@langchain/aws": "^1.5.5",
+    "@langchain/core": "^1.5.5",
     "@langchain/openai": "^1.8.8",
     "@llm-ts-example/common-backend-core": "workspace:*",
     "@llm-ts-example/common-core": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "typescript": "^7.0.2"
   }
 }
